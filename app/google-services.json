@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "982747604084",
+    "project_id": "spyrat-53437",
+    "storage_bucket": "spyrat-53437.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:982747604084:android:7d4e479cb6f4f1758b9d21",
+        "android_client_info": {
+          "package_name": "com.venice.spyrat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBg387IHtKxhFPs00OkFiP95boIBFtWhl4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
